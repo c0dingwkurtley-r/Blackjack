@@ -6,28 +6,28 @@ A simple command-line Blackjack game built in Python using object-oriented progr
 Created as a Python project to practise object-oriented programming, classes, loops, conditional statements, exception handling, and working with lists and objects.
 
 # Features
-Multiple Games: Choose how many rounds you want to play.
-Shuffled Deck: A standard 52-card deck is created and shuffled before each game.
-Hit or Stand: Choose to draw additional cards or keep your current hand.
-Dealer AI: The dealer automatically draws cards until reaching a value of at least 17.
-Blackjack Detection: Automatically detects Blackjack (21) and determines the winner.
-Ace Handling: Aces are worth 11 by default but count as 1 if the hand exceeds 21.
-Bust Detection: Automatically detects when a player or dealer exceeds 21.
-Hidden Dealer Card: The dealer's first card remains hidden until the end of the round.
+- Multiple Games: Choose how many rounds you want to play.
+- Shuffled Deck: A standard 52-card deck is created and shuffled before each game.
+- Hit or Stand: Choose to draw additional cards or keep your current hand.
+- Dealer AI: The dealer automatically draws cards until reaching a value of at least 17.
+- Blackjack Detection: Automatically detects Blackjack (21) and determines the winner.
+- Ace Handling: Aces are worth 11 by default but count as 1 if the hand exceeds 21.
+- Bust Detection: Automatically detects when a player or dealer exceeds 21.
+- Hidden Dealer Card: The dealer's first card remains hidden until the end of the round.
 
 # Game Rules
-Both the player and dealer are initially dealt two cards.
-The goal is to get a hand value as close to 21 as possible without exceeding it.
-Number cards are worth their face value.
-Face cards (Jack, Queen, King) are worth 10 points.
-Aces are worth 11 points but are reduced to 1 if the hand exceeds 21.
-The player can choose to:
-Hit (H): Draw another card.
-Stand (S): Keep the current hand and end their turn.
-If the player exceeds 21, they bust and lose.
-Once the player stands, the dealer draws cards until reaching at least 17.
-The hand with the highest value without exceeding 21 wins.
-Getting exactly 21 with the initial two cards results in Blackjack!
+- Both the player and dealer are initially dealt two cards.
+- The goal is to get a hand value as close to 21 as possible without exceeding it.
+- Number cards are worth their face value.
+- Face cards (Jack, Queen, King) are worth 10 points.
+- Aces are worth 11 points but are reduced to 1 if the hand exceeds 21.
+- The player can choose to:
+- Hit (H): Draw another card.
+- Stand (S): Keep the current hand and end their turn.
+- If the player exceeds 21, they bust and lose.
+- Once the player stands, the dealer draws cards until reaching at least 17.
+- The hand with the highest value without exceeding 21 wins.
+- Getting exactly 21 with the initial two cards results in Blackjack!
 
 # Technologies Used
 - Python 3
